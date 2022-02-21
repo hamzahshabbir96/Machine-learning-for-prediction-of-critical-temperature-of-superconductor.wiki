@@ -1,1 +1,4 @@
-Welcome to the Machine-learning-for-prediction-of-critical-temperature-of-superconductor wiki!
+Developing model based on machine learning to predict critical temperature of superconductors
+# Random Forest Regression
+## Data selection
+# Graph Neural Networks
